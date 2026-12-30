@@ -1,0 +1,9 @@
+*.epub
+*.m4b
+*.wav
+*.mp3
+__pycache__/
+venv/
+venv312/
+sawt-home*/
+out/
